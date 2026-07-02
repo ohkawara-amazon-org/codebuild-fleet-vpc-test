@@ -5,7 +5,7 @@ on:
 
 jobs:
   build:
-    runs-on: codebuild-fleet-vpc-test-3-${{ github.run_id }}-${{ github.run_attempt }}
+    runs-on: codebuild-fleet-vpc-test-4-${{ github.run_id }}-${{ github.run_attempt }}
 
     steps:
     - name: Check IP
